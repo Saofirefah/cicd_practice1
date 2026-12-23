@@ -44,9 +44,7 @@ li:hover {
 
 </style>
 
-<script setup>
-import PlaceCard from './components/PlaceCard.vue'
-</script>
+
 
 <template>
 <main>
@@ -58,4 +56,8 @@ import PlaceCard from './components/PlaceCard.vue'
 <li>บ่อเกลือ</li>
 </ul>
 </main>
+
+<script setup>
+import PlaceCard from './components/PlaceCard.vue'
+</script>
 </template>
